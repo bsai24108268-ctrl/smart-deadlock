@@ -1,0 +1,1 @@
+{"root":["./src/app.test.tsx","./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/bankerstepper.tsx","./src/components/matrixeditor.tsx","./src/components/metricscharts.tsx","./src/components/raggraph.tsx","./src/components/simulationcontrols.tsx","./src/test/setup.ts","./src/utils/pdfexport.ts","./src/utils/validation.ts"],"version":"5.9.3"}
